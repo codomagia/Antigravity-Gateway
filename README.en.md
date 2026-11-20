@@ -67,12 +67,12 @@ Settings are stored in the AntigravityGateway user profile folder by default. Fo
 
 ## Requirements
 
-Linux console builds are available for x64 and ARM64. Startup and generation were tested on Ubuntu x64; the ARM64 build has been cross-compiled only. The Linux archives include usage instructions.
-
-- **OS:** Windows 10 or Windows 11 (x64).
-- **Framework:** .NET Framework 4.7.2 or newer.
+- **Windows:** Windows 10 or 11 (x64), .NET Framework 4.7.2 or newer. Both graphical and console interfaces are available.
+- **Linux:** x64 and ARM64 builds with a console interface. XDG Autostart is used to start Gateway automatically when signing in to the desktop. Instructions are included in the archive.
 - **Applications:** Antigravity, Antigravity IDE or CLI.
 - **Connection:** a secure connection, a running proxy client, or an HTTP, HTTPS or SOCKS5 proxy.
+
+Startup and generation were tested on Ubuntu x64; the Linux ARM64 build was cross-compiled.
 
 ---
 
